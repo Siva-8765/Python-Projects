@@ -1,0 +1,12 @@
+name=input("Enter Your Name")
+age=input("Enter Your Age")
+age=(int)(age)
+city=input("Enter Your City")
+Hobbies=input("Enter Your Hobbies")
+
+print("\n--- PERSONAL INFORMATION ---")
+print(f"Name   : {name}")
+print(f"Age    : {age}")
+print(f"City   : {city}")
+print(f"Hobbies: {Hobbies}")
+print("------------------------------")
